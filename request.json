@@ -1,0 +1,30 @@
+{
+    "token":"0449+whixo1GmePHoYzhxHQUacUNkYU38MgKr9lYejkGIc=MDE5MDEzNjI1NzM0MTEyNDUyOTA0MTYxOTE3Mi4zMC4zMC4xNDUxNzM3MTMxNzA5Mzc0",
+    "buscarCondicionesPago": {
+        "condicionPago": "",
+        "descripcion": "*PORTAL*",
+        "P0014_Version": ""
+      },
+      "buscarMonedas": {
+        "codigoMoneda": "",
+        "descripcion": "*PORTAL*",
+        "P0013_Version": ""
+      },
+      "udcToSearch": [
+        {
+          "productCode": "Q71",
+          "userDefinedCode": "Z1",
+          "description1": "",
+          "description2": "",
+          "specialHandling": ""
+        },
+        {
+          "productCode": "01",
+          "userDefinedCode": "15",
+          "description1": "",
+          "description2": "",
+          "specialHandling": ""
+        }
+      ],
+      "P0004A_Version": ""
+    }

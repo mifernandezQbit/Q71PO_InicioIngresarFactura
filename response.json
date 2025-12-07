@@ -1,0 +1,109 @@
+{
+    "success": true,
+    "rowset": null,
+    "data": {
+        "jde__status": "SUCCESS",
+        "jde__startTimestamp": "2025-01-17T13:35:25.798-0300",
+        "jde__endTimestamp": "2025-01-17T13:35:26.623-0300",
+        "jde__serverExecutionSeconds": 0.825,
+        "CondicionesPago": [
+            {
+                "diasNetoPago": 120,
+                "condicionPago": "120",
+                "descripcion": "IN 120 dias F.Fact PORTAL",
+                "ptjeDto": 0,
+                "diasDto": 0
+            },
+            {
+                "diasNetoPago": 15,
+                "condicionPago": "50",
+                "descripcion": "15 dias fecha Factura PORTAL",
+                "ptjeDto": 0,
+                "diasDto": 0
+            }
+        ],
+        "Monedas": [
+            {
+                "codigoMoneda": "ARS",
+                "descripcion": "PESOS ARG - PORTAL",
+                "decimales": "2"
+            },
+            {
+                "codigoMoneda": "BRL",
+                "descripcion": "Brazilian Real - PORTAL",
+                "decimales": "2"
+            },
+            {
+                "codigoMoneda": "USD",
+                "descripcion": "U.S. Dollar - PORTAL",
+                "decimales": "2"
+            }
+        ],
+        "ValoresUdc": [
+            {
+                "codesList": [
+                    {
+                        "code": "03",
+                        "description01": "AR",
+                        "description02": "3,5",
+                        "specialHandling": "E",
+                        "hardCoded": "N"
+                    }
+                ],
+                "productCode": "Q71",
+                "userDefinedCode": "Z1"
+            },
+            {
+                "codesList": [
+                    {
+                        "code": "",
+                        "description01": "VALOR BLANCO NO BORRAR",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": " "
+                    },
+                    {
+                        "code": "EXT",
+                        "description01": "Proveedor extranjero",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": "N"
+                    },
+                    {
+                        "code": "GUB",
+                        "description01": "Gubernamental",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": "N"
+                    },
+                    {
+                        "code": "JUD",
+                        "description01": "Judicial",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": "N"
+                    },
+                    {
+                        "code": "LOC",
+                        "description01": "Proveedor Local",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": "N"
+                    },
+                    {
+                        "code": "N/A",
+                        "description01": "NO APLICA",
+                        "description02": "SEABOARD",
+                        "specialHandling": " ",
+                        "hardCoded": "N"
+                    }
+                ],
+                "productCode": "01",
+                "userDefinedCode": "15"
+            }
+        ]
+    },
+    "tokenExpirado": false,
+    "errorJde": false,
+    "errorsList": null
+}
